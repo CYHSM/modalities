@@ -68,6 +68,7 @@ TABLE_ROWS = {
     ("tab:depth-sweep", 2, r"& \textsc{PureWide}"): "l32_purewide",
     ("tab:depth-sweep", 2, r"& \textsc{DualPath} $\alpha=50$"): "l32_dual_cap",
     ("tab:gate-controls", 0, r"Token-wise, Eq.~\ref{eq:two-gates}"): "gate_tokenwise",
+    ("tab:gate-controls", 0, r"\quad + gate cap $c{=}1$ (Table~\ref{tab:softcap})"): "cap_a50_F80",
     ("tab:gate-controls", 0, r"Static $0.5/0.5$"): "gate_fixed",
     ("tab:gate-controls", 0, r"Per-layer, token-independent"): "gate_perlayer",
     ("tab:gate-controls", 0, r"Update-only (ungated residual)"): "gate_ungated",

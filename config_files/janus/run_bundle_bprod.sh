@@ -84,6 +84,24 @@ for i in $(seq 0 $((N - 1))); do
             echo "skip $(basename "${CFG}"): already running as job ${OLD}; its chain is kept"; continue
         fi
     fi
+    # A *_WARMSTART.yaml line resumes its base run from the newest checkpoint, exactly as
+    # run_warmstart.sh does (same experiment-dir lookup, `modalities warmstart`).
+    MODE=run; CKPT_INFO=""
+    if [[ "$(basename "${CFG}")" == *_WARMSTART.yaml ]]; then
+        MODE=warmstart
+        WSN=$(basename "${CFG}"); BASEN="${WSN%_WARMSTART.yaml}.yaml"
+        for d in $(ls -1dt "${EXPERIMENT_ROOT}"/*/); do
+            if [ -f "${d}/last_checkpoint_info.json" ] && { [ -f "${d}/${BASEN}" ] || [ -f "${d}/${WSN}" ]; }; then
+                CKPT_INFO="${d%/}/last_checkpoint_info.json"; break
+            fi
+        done
+        [ -n "${CKPT_INFO}" ] || { echo "skip ${WSN}: no resumable experiment"; continue; }
+        CK=$(grep -oE '"checkpoint_folder_path": *"[^"]+"' "${CKPT_INFO}")
+        SEEN=$(echo "${CK}" | grep -oE 'seen_steps_[0-9]+' | grep -oE '[0-9]+')
+        TGT=$(echo "${CK}" | grep -oE 'target_steps_[0-9]+' | grep -oE '[0-9]+')
+        if [ -n "${SEEN}" ] && [ "${SEEN}" -ge "${TGT:-0}" ]; then echo "skip ${WSN}: already at target"; continue; fi
+        echo "resume ${BASEN} from step ${SEEN} (${CKPT_INFO})"
+    fi
     GROUP=("${HOSTS[@]:$((i * GROUP_NODES)):${GROUP_NODES}}")
     NODELIST=$(IFS=,; echo "${GROUP[*]}")
     echo "run $((i + 1)): ${CFG} on ${NODELIST}"
@@ -92,7 +110,7 @@ for i in $(seq 0 $((N - 1))); do
          --nodelist="${NODELIST}" \
          --output="logs/janus-bundle-${SLURM_JOB_ID}_$((i + 1)).log" \
          --error="logs/janus-bundle-${SLURM_JOB_ID}_$((i + 1)).err" \
-         --export=ALL,CONFIG_FILE_PATH="${CFG}",MASTER_ADDR="${GROUP[0]}",MASTER_PORT=$((20000 + SLURM_JOB_ID % 10000 + i)) \
+         --export=ALL,CONFIG_FILE_PATH="${CFG}",MODE="${MODE}",CKPT_INFO="${CKPT_INFO}",MASTER_ADDR="${GROUP[0]}",MASTER_PORT=$((20000 + SLURM_JOB_ID % 10000 + i)) \
          bash -c '
   [ "${SLURM_PROCID}" = 0 ] && echo "probe(step): $(hostname) nproc=$(nproc) gpus=$(nvidia-smi -L | wc -l) config=${CONFIG_FILE_PATH}"
   source "${VENV_DIR}/bin/activate"
@@ -104,10 +122,11 @@ for i in $(seq 0 $((N - 1))); do
       --nproc_per_node="${GPUS_PER_NODE}" \
       --rdzv_backend=c10d \
       --rdzv_endpoint="${MASTER_ADDR}:${MASTER_PORT}" \
-      "$(which modalities)" run \
+      "$(which modalities)" ${MODE} \
       --config_file_path "${CONFIG_FILE_PATH}" \
+      ${CKPT_INFO:+--last_checkpoint_info_file_path "${CKPT_INFO}"} \
       --experiments_root_path "${EXPERIMENT_ROOT}"
-' &
+' </dev/null &
     PIDS+=($!); RUNIDX+=($i)
     sleep 5   # distinct experiment-id timestamps
 done
