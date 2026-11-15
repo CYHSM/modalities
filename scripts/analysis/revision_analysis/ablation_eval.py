@@ -76,7 +76,8 @@ CLASS_MASK = {"mask": None}
 # for the perturbation-matched control; n_over1 counts gate values pushed above 1 by a mix
 # intervention (possible when a token's g_d + g_w > 1), reported for transparency.
 GATE_STATE = {"record": None, "n_over1": 0, "n_total": 0}
-MIX_MODES = ("ratio_shuffle", "ratio_mean", "sum_shuffle", "sum_mean")
+MIX_MODES = ("ratio_shuffle", "ratio_mean", "sum_shuffle", "sum_mean", "ratio_wide", "ratio_deep")
+# ratio_wide / ratio_deep: send the whole gate sum g_d+g_w to one path (used per layer by layer_sweep.py)
 
 def parse_ablation(spec: str):
     """Parse a comma-separated ablation spec.
@@ -264,6 +265,10 @@ def _wrap_two_gates(gate_module, g_deep, g_wide, do_shuffle, mix=None):
                 s = _shuffle_T(s)
             elif mix == "sum_mean":
                 s = s.mean(dim=1, keepdim=True).expand_as(s)
+            elif mix == "ratio_wide":
+                r = _t.zeros_like(r)
+            elif mix == "ratio_deep":
+                r = _t.ones_like(r)
             gates = _t.cat([r * s, (1 - r) * s], dim=-1)
             GATE_STATE["n_over1"] += int((gates > 1).sum())
             GATE_STATE["n_total"] += gates.numel()
