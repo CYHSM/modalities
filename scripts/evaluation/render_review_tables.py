@@ -81,9 +81,15 @@ TABLE_ROWS = {
 
 
 def find_run(config_name: str):
-    """Newest experiment dir holding the config (or its WARMSTART twin) with a finished checkpoint."""
+    """Experiment dir holding the config (or its WARMSTART twin) with a finished checkpoint.
+
+    Some runs exist twice (a normal-QOS copy and a bprod-bundle copy of the same config and
+    seed, launched as a fallback). The rule is fixed in advance and does not look at results:
+    take the copy that started first (experiment ids begin with the start time) among those
+    that finished training. If that copy's eval is not done yet, the seed counts as missing.
+    """
     twin = config_name[: -len(".yaml")] + "_WARMSTART.yaml"
-    for d in sorted(glob.glob(f"{BUD}/*/"), key=os.path.getmtime, reverse=True):
+    for d in sorted(glob.glob(f"{BUD}/*/")):
         if not (os.path.exists(d + config_name) or os.path.exists(d + twin)):
             continue
         for c in glob.glob(d + "eid_*"):
@@ -161,10 +167,10 @@ def bold_best(lines: list, start: int, end: int) -> None:
             lines[i] = lead + " & ".join(c) + r" \\"
 
 
-def apply(tex_path: str, data: dict) -> None:
+def apply(tex_path: str, data: dict, only=None) -> None:
     lines = open(tex_path).read().split("\n")
     changed = 0
-    for label in {k[0] for k in TABLE_ROWS}:
+    for label in {k[0] for k in TABLE_ROWS if not only or k[0] in only}:
         start = next(i for i, l in enumerate(lines) if f"\\label{{{label}}}" in l)
         end = next(i for i in range(start, len(lines)) if "\\end{tabular}" in lines[i])
         block = -1
@@ -193,6 +199,7 @@ def apply(tex_path: str, data: dict) -> None:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--apply", metavar="MAIN_TEX")
+    ap.add_argument("--tables", nargs="*", help="only these labels, e.g. tab:gate-controls")
     a = ap.parse_args()
     data = {arm: arm_runs(stem) for arm, stem in ARMS.items()}
     hdr = "  ".join(f"{k:>8}" for k, _ in METRICS)
@@ -208,7 +215,7 @@ def main() -> None:
         else:
             print(f"{arm:14} {seeds:10} (no finished eval)")
     if a.apply:
-        apply(a.apply, data)
+        apply(a.apply, data, a.tables)
 
 
 if __name__ == "__main__":
