@@ -1,0 +1,30 @@
+\begin{table}[t]
+\centering
+\caption{\rev{\textbf{Per-token forward FLOPs including attention scores} ($L{=}16$, $T{=}4096$, GFLOPs). ``Weight'' is the matched weight-matmul budget ($L\cdot F_M$). ``+causal'' adds the $QK^\top$ and $AV$ products with causal masking ($2Td$ per attention pass and layer), ``+dense'' without it ($4Td$). Ratios are relative to \textsc{PureWide} of the same budget. The LM head (0.077 GFLOPs) is identical for all models and excluded; training FLOPs are $\approx 3\times$ forward.}}
+\label{tab:total-flops}
+\small
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{l c ccc ccc}
+\toprule
+ & & \multicolumn{3}{c}{$F_M = 80$M} & \multicolumn{3}{c}{$F_M = 160$M} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+Config & Attn passes & Weight & +causal & +dense & Weight & +causal & +dense \\
+\midrule
+\textsc{PureWide} & 1 & 1.28 & 1.38 (1.00$\times$) & 1.48 (1.00$\times$) & 2.57 & 2.67 (1.00$\times$) & 2.77 (1.00$\times$) \\
+\midrule
+\textsc{PureLoop} $K{=}2$ & 2 & 1.27 & 1.48 (1.07$\times$) & 1.68 (1.13$\times$) & 2.56 & 2.76 (1.03$\times$) & 2.96 (1.07$\times$) \\
+\textsc{PureLoop} $K{=}3$ & 3 & 1.27 & 1.58 (1.14$\times$) & 1.88 (1.26$\times$) & 2.55 & 2.85 (1.07$\times$) & 3.15 (1.14$\times$) \\
+\textsc{PureLoop} $K{=}4$ & 4 & 1.26 & 1.67 (1.20$\times$) & 2.07 (1.39$\times$) & 2.55 & 2.95 (1.11$\times$) & 3.35 (1.21$\times$) \\
+\midrule
+\textsc{Dual} $\alpha{=}25$, $K{=}2$ & 3 & 1.27 & 1.57 (1.14$\times$) & 1.87 (1.26$\times$) & 2.55 & 2.85 (1.07$\times$) & 3.15 (1.14$\times$) \\
+\textsc{Dual} $\alpha{=}25$, $K{=}3$ & 4 & 1.27 & 1.67 (1.21$\times$) & 2.07 (1.40$\times$) & 2.55 & 2.96 (1.11$\times$) & 3.36 (1.21$\times$) \\
+\textsc{Dual} $\alpha{=}25$, $K{=}4$ & 5 & 1.28 & 1.78 (1.29$\times$) & 2.29 (1.54$\times$) & 2.54 & 3.04 (1.14$\times$) & 3.55 (1.28$\times$) \\
+\textsc{Dual} $\alpha{=}50$, $K{=}2$ & 3 & 1.27 & 1.57 (1.14$\times$) & 1.87 (1.26$\times$) & 2.55 & 2.85 (1.07$\times$) & 3.16 (1.14$\times$) \\
+\textsc{Dual} $\alpha{=}50$, $K{=}3$ & 4 & 1.27 & 1.68 (1.21$\times$) & 2.08 (1.40$\times$) & 2.55 & 2.96 (1.11$\times$) & 3.36 (1.21$\times$) \\
+\textsc{Dual} $\alpha{=}50$, $K{=}4$ & 5 & 1.26 & 1.76 (1.27$\times$) & 2.27 (1.53$\times$) & 2.54 & 3.05 (1.14$\times$) & 3.55 (1.28$\times$) \\
+\textsc{Dual} $\alpha{=}75$, $K{=}2$ & 3 & 1.27 & 1.57 (1.14$\times$) & 1.87 (1.26$\times$) & 2.55 & 2.85 (1.07$\times$) & 3.16 (1.14$\times$) \\
+\textsc{Dual} $\alpha{=}75$, $K{=}3$ & 4 & 1.26 & 1.67 (1.20$\times$) & 2.07 (1.39$\times$) & 2.55 & 2.95 (1.11$\times$) & 3.35 (1.21$\times$) \\
+\textsc{Dual} $\alpha{=}75$, $K{=}4$ & 5 & 1.26 & 1.76 (1.27$\times$) & 2.27 (1.53$\times$) & 2.54 & 3.05 (1.14$\times$) & 3.55 (1.28$\times$) \\
+\bottomrule
+\end{tabular}
+\end{table}

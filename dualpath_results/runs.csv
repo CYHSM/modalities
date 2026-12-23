@@ -1,0 +1,131 @@
+root,experiment,config,seed,used_in,c4,wiki,cs_acc,cs_bpb,gsm8k,math_bpb
+experiments_emnlp,2026-05-12__06-08-00_e2024d4668888064,16e7_loops2__dm768_L16_loop1_F160M_ffnW50624_purewide.yaml,42,F160M sweep,1.0183,0.9224,0.5384,0.9636,0.1250,0.5077
+experiments_emnlp,2026-05-12__06-09-41_7254f5ea8908ea68,16e7_loops2__dm768_L16_loop2_F160M_ffnD11392_ffnW24448_dual_a50_nocross.yaml,42,F160M sweep,1.0163,0.9208,0.5358,0.9608,0.1084,0.5134
+experiments_emnlp,2026-05-12__06-11-54_39f82a99b9139191,16e7_loops2__dm768_L16_loop2_F160M_ffnD11392_ffnW24448_dual_a50.yaml,42,,1.0174,0.9204,0.5369,0.9591,0.0957,0.5114
+experiments_emnlp,2026-05-12__06-20-07_2ea9009c2f88baaf,16e7_loops2__dm768_L16_loop2_F160M_ffnD4864_ffnW37440_dual_a25.yaml,42,,1.0119,0.9143,0.5374,0.9556,0.1074,0.5054
+experiments_emnlp,2026-05-12__06-22-22_2f1c521a1032dabb,16e7_loops3__dm768_L16_loop3_F160M_ffnD7104_ffnW24448_dual_a50.yaml,42,,1.0139,0.9142,0.5353,0.9663,0.1201,0.5044
+experiments_emnlp,2026-05-12__06-22-22_aa12cd089a6c295f,16e7_loops2__dm768_L16_loop2_F160M_ffnL24448_pureloop.yaml,42,F160M sweep,1.0270,0.9312,0.5303,0.9814,0.1045,0.5091
+experiments_emnlp,2026-05-12__06-22-22_ca676302df5a632b,16e7_loops3__dm768_L16_loop3_F160M_ffnD2752_ffnW37440_dual_a25.yaml,42,,1.0117,0.9082,0.5382,0.9625,0.1172,0.5082
+experiments_emnlp,2026-05-12__06-22-22_df7fe41fc19c1e79,16e7_loops3__dm768_L16_loop3_F160M_ffnD11392_ffnW11392_dual_a75.yaml,42,,1.0213,0.9264,0.5322,0.9651,0.1270,0.5054
+experiments_emnlp,2026-05-12__06-22-54_3719e6b84f11c9c1,16e7_loops4__dm768_L16_loop4_F160M_ffnD4864_ffnW24448_dual_a50_nocross.yaml,42,F160M sweep,1.0166,0.9201,0.5326,0.9704,0.1328,0.4959
+experiments_emnlp,2026-05-12__06-22-54_5fbb9f8b59de6227,16e7_loops4__dm768_L16_loop4_F160M_ffnD1600_ffnW37440_dual_a25.yaml,42,,1.0176,0.9207,0.5366,0.9655,0.1055,0.5108
+experiments_emnlp,2026-05-12__06-56-56_1df3d1398b4f95df,16e7_loops4__dm768_L16_loop4_F160M_ffnD4864_ffnW24448_dual_a50.yaml,42,,1.0135,0.9157,0.5365,0.9544,0.0996,0.5060
+experiments_emnlp,2026-05-12__07-03-01_bc71839bf8037f70,16e7_loops4__dm768_L16_loop4_F160M_ffnD8128_ffnW11392_dual_a75.yaml,42,,1.0192,0.9192,0.5413,0.9573,0.1436,0.5004
+experiments_emnlp,2026-05-12__08-25-36_59f1db86439d8912,16e7_loops4__dm768_L16_loop4_F160M_ffnL11392_pureloop.yaml,42,F160M sweep,1.0446,0.9453,0.5137,1.0010,0.0938,0.5199
+experiments_emnlp,2026-05-13__02-00-20_7ad77be5d81edda7,8e7_loops2__dm768_L16_loop1_F80M_ffnW24576_purewide.yaml,42,F80M sweep,1.0370,0.9461,0.5203,0.9920,0.0791,0.5261
+experiments_emnlp,2026-05-13__02-00-50_9c024b0ce178595d,8e7_loops2__dm768_L16_loop2_F80M_ffnD1600_ffnW17920_dual_a25.yaml,42,,1.0335,0.9360,0.5264,0.9812,0.0918,0.5259
+experiments_emnlp,2026-05-13__02-05-13_fa51525556e2cd3b,8e7_loops2__dm768_L16_loop2_F80M_ffnD4864_ffnW11392_dual_a50_nocross.yaml,42,F80M sweep,1.0374,0.9453,0.5265,0.9826,0.0801,0.5208
+experiments_emnlp,2026-05-13__02-10-47_2129d8ea7fd4a78a,8e7_loops2__dm768_L16_loop2_F80M_ffnD4864_ffnW11392_dual_a50.yaml,42,,1.0351,0.9425,0.5221,0.9773,0.0889,0.5191
+experiments_emnlp,2026-05-13__02-14-09_b2f3772398fc099d,8e7_loops2__dm768_L16_loop2_F80M_ffnD8128_ffnW4864_dual_a75.yaml,42,,1.0410,0.9492,0.5187,0.9913,0.0850,0.5279
+experiments_emnlp,2026-05-13__02-21-25_03070170b2aa73fa,8e7_loops3__dm768_L16_loop3_F80M_ffnD2752_ffnW11392_dual_a50_nocross.yaml,42,F80M sweep,1.0358,0.9382,0.5269,0.9808,0.1006,0.5206
+experiments_emnlp,2026-05-13__04-35-29_97b2957e2b6c6774,8e7_loops3__dm768_L16_loop3_F80M_ffnD4864_ffnW4864_dual_a75.yaml,42,,1.0437,0.9491,0.5220,0.9906,0.1113,0.5185
+experiments_emnlp,2026-05-13__04-35-31_7d58cae6a0d0b7d0,8e7_loops3__dm768_L16_loop3_F80M_ffnD576_ffnW17920_dual_a25.yaml,42,,1.0344,0.9435,0.5243,0.9871,0.0771,0.5243
+experiments_emnlp,2026-05-13__04-56-22_7772cb76cea79b1e,8e7_loops3__dm768_L16_loop3_F80M_ffnL7104_pureloop.yaml,42,F80M sweep,1.0652,0.9757,0.5067,1.0236,0.0723,0.5454
+experiments_emnlp,2026-05-13__05-25-03_e3f7d3d2ad461681,8e7_loops4__dm768_L16_loop4_F80M_ffnD1600_ffnW11392_dual_a50_nocross.yaml,42,F80M sweep,1.0362,0.9393,0.5256,0.9820,0.0898,0.5198
+experiments_emnlp,2026-05-13__05-25-35_7d3d97ade02ddee8,8e7_loops4__dm768_L16_loop4_F80M_ffnD1600_ffnW11392_dual_a50.yaml,42,,1.0383,0.9426,0.5231,0.9828,0.1113,0.5229
+experiments_emnlp,2026-05-13__05-26-07_c8b0ac367217d4af,8e7_loops4__dm768_L16_loop4_F80M_ffnD3264_ffnW4864_dual_a75.yaml,42,,1.0457,0.9474,0.5238,0.9902,0.1016,0.5191
+experiments_emnlp,2026-05-13__05-26-41_ad325786b9d66d26,8e7_loops4__dm768_L16_loop4_F80M_ffnD64_ffnW17920_dual_a25.yaml,42,,1.0333,0.9397,0.5234,1.0012,0.0752,0.5241
+experiments_emnlp,2026-05-13__05-28-26_cba0ba4a0338106f,8e7_loops4__dm768_L16_loop4_F80M_ffnL4864_pureloop.yaml,42,F80M sweep,1.0777,0.9918,0.5031,1.0352,0.0527,0.5564
+experiments_emnlp,2026-05-14__08-06-56_21608327b9087218,16e7_loops2__dm768_L16_loop2_F160M_ffnD17920_ffnW11392_dual_a75.yaml,42,,1.0183,0.9201,0.5376,0.9651,0.1201,0.5067
+experiments_emnlp,2026-05-14__08-07-59_50122419e575e16d,16e7_loops3__dm768_L16_loop3_F160M_ffnD7104_ffnW24448_dual_a50_nocross.yaml,42,F160M sweep,1.0138,0.9147,0.5360,0.9572,0.1074,0.5071
+experiments_emnlp,2026-05-14__08-53-02_4216c33dec516135,16e7_loops3__dm768_L16_loop3_F160M_ffnL15744_pureloop.yaml,42,F160M sweep,1.0367,0.9388,0.5244,0.9894,0.1191,0.5150
+experiments_emnlp,2026-05-14__10-44-13_0b483d980bfda4b4,8e7_loops3__dm768_L16_loop3_F80M_ffnD2752_ffnW11392_dual_a50.yaml,42,,1.0340,0.9377,0.5262,0.9918,0.1113,0.5180
+experiments_emnlp,2026-05-15__04-29-48_f2cc5cc7dee9c20b,8e7_loops2__dm768_L16_loop2_F80M_ffnL11392_pureloop.yaml,42,F80M sweep,1.0513,0.9608,0.5036,1.0028,0.0723,0.5372
+experiments_emnlp,2026-05-18__12-12-23_207cde6cd1273411,8e7_loops3__dm768_L16_loop3_F80M_ffnD576_ffnW17920_dual_a25_nocross.yaml,42,F80M sweep,1.0331,0.9344,0.5239,0.9827,0.0879,0.5240
+experiments_emnlp,2026-05-18__12-12-23_2b5348bcf89b949f,16e7_loops3__dm768_L16_loop3_F160M_ffnD2752_ffnW37440_dual_a25_nocross.yaml,42,F160M sweep,1.0138,0.9177,0.5493,0.9655,0.1084,0.5085
+experiments_emnlp,2026-05-18__12-12-23_355c95b231e4474c,16e7_loops4__dm768_L16_loop4_F160M_ffnD1600_ffnW37440_dual_a25_nocross.yaml,42,F160M sweep,1.0129,0.9108,0.5420,0.9610,0.1250,0.5066
+experiments_emnlp,2026-05-18__12-12-23_59f7fd9274a1eb2c,16e7_loops2__dm768_L16_loop2_F160M_ffnD4864_ffnW37440_dual_a25_nocross.yaml,42,F160M sweep,1.0130,0.9137,0.5374,0.9755,0.0996,0.5109
+experiments_emnlp,2026-05-18__13-49-25_46661c3a0490b08d,8e7_loops2__dm768_L16_loop2_F80M_ffnD1600_ffnW17920_dual_a25_nocross.yaml,42,F80M sweep,1.0311,0.9373,0.5283,0.9888,0.0879,0.5228
+experiments_emnlp,2026-05-18__19-28-55_0d6659323c9236d8,8e7_loops2__dm768_L16_loop2_F80M_ffnD8128_ffnW4864_dual_a75_nocross.yaml,42,F80M sweep,1.0395,0.9477,0.5218,0.9866,0.1006,0.5282
+experiments_emnlp,2026-05-18__19-28-56_159b57f1f3f20442,8e7_loops4__dm768_L16_loop4_F80M_ffnD3264_ffnW4864_dual_a75_nocross.yaml,42,F80M sweep,1.0451,0.9480,0.5249,0.9892,0.0918,0.5227
+experiments_emnlp,2026-05-18__19-28-56_35921c8a7d8e2634,dm768_L64_loop1_F80M_ffnW4992_purewide_expanded.yaml,42,unrolled,1.0262,0.9260,0.5303,0.9789,0.1367,0.5015
+experiments_emnlp,2026-05-18__19-28-56_55916ccdd76d9adc,16e7_loops4__dm768_L16_loop4_F160M_ffnD8128_ffnW11392_dual_a75_nocross.yaml,42,F160M sweep,1.0212,0.9241,0.5335,0.9700,0.1406,0.5047
+experiments_emnlp,2026-05-18__19-28-56_7d6f149ca64eea51,16e7_loops2__dm768_L16_loop2_F160M_ffnD17920_ffnW11392_dual_a75_nocross.yaml,42,F160M sweep,1.0203,0.9220,0.5202,0.9744,0.1055,0.5130
+experiments_emnlp,2026-05-18__19-28-58_635662eb51947f62,8e7_loops3__dm768_L16_loop3_F80M_ffnD4864_ffnW4864_dual_a75_nocross.yaml,42,F80M sweep,1.0472,0.9508,0.5192,0.9870,0.0820,0.5269
+experiments_emnlp,2026-05-18__19-28-58_b0f6ff56da44e1d2,dm768_L48_loop1_F80M_ffnW7232_purewide_expanded.yaml,42,unrolled,1.0254,0.9248,0.5236,0.9702,0.1357,0.5037
+experiments_emnlp,2026-05-18__19-28-58_b701cc1f92e023b7,dm768_L48_loop1_F160M_ffnW15872_purewide_expanded.yaml,42,unrolled,1.0070,0.9001,0.5443,0.9557,0.1836,0.4892
+experiments_emnlp,2026-05-18__19-28-59_78bcbfab173bc55b,dm768_L32_loop1_F160M_ffnW24576_purewide_expanded.yaml,42,unrolled,1.0081,0.9030,0.5439,0.9575,0.1514,0.4910
+experiments_emnlp,2026-05-18__19-28-59_b5263d4c7baf76af,16e7_loops3__dm768_L16_loop3_F160M_ffnD11392_ffnW11392_dual_a75_nocross.yaml,42,F160M sweep,1.0188,0.9214,0.5384,0.9572,0.1094,0.5093
+experiments_emnlp,2026-05-18__19-29-00_09776dacfbd02318,dm768_L32_loop1_F80M_ffnW11520_purewide_expanded.yaml,42,unrolled,1.0268,0.9243,0.5347,0.9709,0.1309,0.5060
+experiments_emnlp,2026-05-18__22-41-23_d8e95812e2a31843,dm768_L64_loop1_F160M_ffnW11520_purewide_expanded.yaml,42,unrolled,1.0069,0.9012,0.5459,0.9467,0.1602,0.4845
+experiments_emnlp,2026-05-18__23-27-56_3af89f56dea89107,8e7_loops4__dm768_L16_loop4_F80M_ffnD64_ffnW17920_dual_a25_nocross.yaml,42,F80M sweep,1.0374,0.9420,0.5163,0.9902,0.0664,0.5253
+experiments_budapest,2026-07-24__18-39-17_8bbbdb520711f375,16e7_loops2__dm768_L16_loop1_F160M_ffnW50624_purewide.yaml,43,F160M seeds,1.0180,0.9184,0.5404,0.9783,0.1182,0.5057
+experiments_budapest,2026-07-24__18-41-25_36b265498cedb5f7,16e7_loops2__dm768_L16_loop2_F160M_ffnL24448_pureloop.yaml,43,F160M seeds,1.0269,0.9267,0.5322,0.9869,0.1338,0.5107
+experiments_budapest,2026-07-24__18-43-42_ffd20f609cbe702b,16e7_loops3__dm768_L16_loop3_F160M_ffnL15744_pureloop.yaml,43,F160M seeds,1.0368,0.9422,0.5190,0.9852,0.1348,0.5130
+experiments_budapest,2026-07-24__18-51-54_a8ce64b4a2b88bd3,16e7_loops4__dm768_L16_loop4_F160M_ffnL11392_pureloop.yaml,43,F160M seeds,1.0430,0.9448,0.5146,0.9846,0.1104,0.5134
+experiments_budapest,2026-07-24__19-52-44_48105428c1fd2d82,16e7_loops4__dm768_L16_loop4_F160M_ffnD1600_ffnW37440_dual_a25_nocross.yaml,43,F160M seeds,1.0157,0.9131,0.5347,0.9639,0.1123,0.5047
+experiments_budapest,2026-07-24__20-29-47_8868c7e041195def,16e7_loops4__dm768_L16_loop4_F160M_ffnD4864_ffnW24448_dual_a50_nocross.yaml,43,F160M seeds,1.0156,0.9146,0.5418,0.9578,0.1260,0.4993
+experiments_budapest,2026-07-24__20-35-33_54b4363cb17b7875,16e7_loops4__dm768_L16_loop4_F160M_ffnD8128_ffnW11392_dual_a75_nocross.yaml,43,F160M seeds,1.0217,0.9209,0.5332,0.9645,0.1377,0.5027
+experiments_budapest,2026-07-24__20-43-59_9bf743665565e1b5,16e7_loops2__dm768_L16_loop1_F160M_ffnW50624_purewide.yaml,44,F160M seeds,1.0192,0.9225,0.5342,0.9625,0.1152,0.5063
+experiments_budapest,2026-07-24__20-44-16_3cdff85aa15370b9,16e7_loops2__dm768_L16_loop2_F160M_ffnL24448_pureloop.yaml,44,F160M seeds,1.0276,0.9303,0.5257,0.9779,0.1221,0.5089
+experiments_budapest,2026-07-24__20-49-08_c8dd392cdda6300c,16e7_loops3__dm768_L16_loop3_F160M_ffnL15744_pureloop.yaml,44,F160M seeds,1.0362,0.9375,0.5210,0.9793,0.0840,0.5142
+experiments_budapest,2026-07-24__20-55-59_a63b386ae5a3df8f,16e7_loops4__dm768_L16_loop4_F160M_ffnL11392_pureloop.yaml,44,F160M seeds,1.0465,0.9484,0.5119,1.0063,0.0830,0.5237
+experiments_budapest,2026-07-24__20-56-05_d035cae6de83dd00,16e7_loops4__dm768_L16_loop4_F160M_ffnD1600_ffnW37440_dual_a25_nocross.yaml,44,F160M seeds,1.0136,0.9143,0.5412,0.9573,0.1172,0.5094
+experiments_budapest,2026-07-24__21-33-30_86448890015102b6,16e7_loops4__dm768_L16_loop4_F160M_ffnD4864_ffnW24448_dual_a50_nocross.yaml,44,F160M seeds,1.0173,0.9171,0.5397,0.9833,0.1162,0.5104
+experiments_budapest,2026-07-24__22-07-53_e2cd3461d055b1fe,16e7_loops4__dm768_L16_loop4_F160M_ffnD8128_ffnW11392_dual_a75_nocross.yaml,44,F160M seeds,1.0204,0.9195,0.5350,0.9620,0.1543,0.4971
+experiments_budapest,2026-08-24__19-54-25_b35b9653a5b22eaf,16e7_loops4__dm768_L16_loop4_F160M_ffnD4864_ffnW24448_dual_a50_nocross.yaml,43,,1.0153,0.9139,0.5386,0.9602,0.1201,0.5066
+experiments_budapest,2026-08-24__20-30-03_82f71b9b56c16026,8e7_loops4__dm768_L16_loop4_F80M_ffnD1600_ffnW11392_dual_a50_nocross.yaml,43,,nan,nan,0.3434,nan,,
+experiments_budapest,2026-09-09__04-09-00_0e374d225f00cce6,8e7_loops2__dm768_L32_loop1_F80M_ffnW24576_purewide_lr2e4.yaml,43,,1.0341,0.9402,0.5195,0.9760,,0.5313
+experiments_budapest,2026-09-09__04-14-57_a9fabf00774e8a00,8e7_loops4__dm768_L32_loop4_F80M_dual_a50_nocross_convexgate.yaml,43,,1.0136,0.9065,0.5443,0.9522,,0.4936
+experiments_budapest,2026-09-10__05-47-34_4c2694a69d16531d,8e7_loops2__dm768_L32_loop1_F80M_ffnW24576_purewide.yaml,43,depth sweep,1.0076,0.9027,0.5438,0.9488,0.1260,0.4925
+experiments_budapest,2026-09-13__03-54-08_e2578e41d2128d01,8e7_loops4__dm768_L32_loop4_F80M_dual_a50_nocross_softcap1.yaml,43,depth sweep,1.0144,0.9051,0.5412,0.9517,0.1748,0.4848
+experiments_budapest,2026-09-13__03-57-19_7baca097a6a8a0d2,16e7_loops4__dm768_L16_loop4_F160M_dual_a50_nocross_softcap1.yaml,43,softcap,1.0096,0.9051,0.5430,0.9529,0.1377,0.4894
+experiments_budapest,2026-09-14__01-39-55_a60bd94f927862fe,8e7_loops4__dm768_L8_loop4_F80M_dual_a50_nocross_softcap1.yaml,43,depth sweep,1.0720,0.9832,0.4992,1.0252,0.0508,0.5611
+experiments_budapest,2026-09-14__01-40-27_bfe620344dd90688,8e7_loops2__dm768_L8_loop1_F80M_ffnW24576_purewide.yaml,43,depth sweep,1.0778,0.9972,0.4893,1.0469,0.0322,0.5724
+experiments_budapest,2026-09-14__01-44-11_4767e14501931d3a,8e7_loops4__dm768_L16_loop4_F80M_dual_a50_nocross_softcap1.yaml,43,softcap,1.0361,0.9332,0.5233,0.9740,0.1348,0.5116
+experiments_budapest,2026-11-08__05-29-54_0773225fe3cee2c1,8e7_loops2__dm768_L16_loop1_F80M_ffnW32704_purewide_attnmatched_s42.yaml,42,Table 11 (compute-matched) PureWide F80M,1.0293,0.9326,0.5309,0.9771,0.0908,0.5171
+experiments_budapest,2026-11-08__05-33-20_23005f528a79a078,8e7_loops2__dm768_L16_loop1_F80M_ffnW32704_purewide_attnmatched_s43.yaml,43,Table 11 (compute-matched) PureWide F80M,1.0276,0.9318,0.5277,0.9783,0.0879,0.5193
+experiments_budapest,2026-11-08__05-33-42_7922ee0611c322a3,8e7_loops2__dm768_L16_loop1_F80M_ffnW32704_purewide_attnmatched_s44.yaml,44,Table 11 (compute-matched) PureWide F80M,1.0287,0.9344,0.5246,0.9854,0.0947,0.5166
+experiments_budapest,2026-11-08__05-34-35_2d74843bfe6ede4e,8e7_loops4__dm768_L16_loop4_F80M_ffnL5504_pureloop_attnmatched_s42.yaml,42,Table 11 PureLoop K4 F80M,1.0775,0.9884,0.4953,1.0330,0.0449,0.5581
+experiments_budapest,2026-11-08__05-42-16_28745c6c20619aad,8e7_loops4__dm768_L16_loop4_F80M_ffnL5504_pureloop_attnmatched_s43.yaml,43,Table 11 PureLoop K4 F80M,1.0725,0.9809,0.4984,1.0250,0.0674,0.5533
+experiments_budapest,2026-11-08__05-43-35_127970a9aa30e159,8e7_loops4__dm768_L16_loop4_F80M_ffnL5504_pureloop_attnmatched_s44.yaml,44,Table 11 PureLoop K4 F80M,1.0727,0.9815,0.4985,1.0250,0.0625,0.5545
+experiments_budapest,2026-11-08__06-04-20_75fa156f066af0b9,16e7_loops2__dm768_L16_loop1_F160M_ffnW58432_purewide_attnmatched_s44.yaml,44,Table 11 PureWide F160M,1.0160,0.9161,0.5371,0.9595,0.0947,0.5056
+experiments_budapest,2026-11-08__06-13-03_f12c1411eab47516,16e7_loops4__dm768_L16_loop4_F160M_ffnL11968_pureloop_attnmatched_s42.yaml,42,Table 11 PureLoop K4 F160M,1.0425,0.9474,0.5160,0.9922,0.1201,0.5159
+experiments_budapest,2026-11-08__06-26-40_bc00629ab4f6c455,16e7_loops4__dm768_L16_loop4_F160M_ffnL11968_pureloop_attnmatched_s43.yaml,43,Table 11 PureLoop K4 F160M,1.0445,0.9485,0.5166,0.9874,0.1113,0.5159
+experiments_budapest,2026-11-08__07-01-20_1147b0705b33df01,8e7_loops4__dm768_L16_loop4_F80M_ffnD1600_ffnW11392_dual_a50_nocross_gatefixed_s44.yaml,44,Table 12 static 0.5/0.5,1.0353,0.9365,0.5270,0.9813,0.1074,0.5161
+experiments_budapest,2026-11-08__07-01-20_8f4f8c4d26232dce,8e7_loops4__dm768_L16_loop4_F80M_ffnD1600_ffnW11392_dual_a50_nocross_gatefixed_s43.yaml,43,Table 12 static 0.5/0.5,1.0366,0.9358,0.5187,0.9891,0.1143,0.5113
+experiments_budapest,2026-11-08__07-01-20_e52780b96608d422,8e7_loops4__dm768_L16_loop4_F80M_ffnD1600_ffnW11392_dual_a50_nocross_gatefixed_s42.yaml,42,Table 12 static 0.5/0.5,1.0376,0.9408,0.5177,0.9933,0.1377,0.5114
+experiments_budapest,2026-11-08__07-01-20_e89446ef5a480dc5,16e7_loops4__dm768_L16_loop4_F160M_ffnL11968_pureloop_attnmatched_s44.yaml,44,Table 11 PureLoop K4 F160M,1.0399,0.9430,0.5200,0.9850,0.1270,0.5174
+experiments_budapest,2026-11-08__07-03-28_de17d16de1639d9d,8e7_loops4__dm768_L16_loop4_F80M_ffnD1600_ffnW11392_dual_a50_nocross_gateperlayer_s42.yaml,42,Table 12 per-layer,1.0372,0.9372,0.5298,0.9866,0.1309,0.5135
+experiments_budapest,2026-11-08__14-45-10_3bf75422530fd697,8e7_loops4__dm768_L16_loop4_F80M_ffnD1600_ffnW11392_dual_a50_nocross_gateperlayer_s43.yaml,43,Table 12 per-layer,1.0364,0.9369,0.5280,0.9822,0.1299,0.5159
+experiments_budapest,2026-11-08__14-48-33_163cdcf8bb974237,8e7_loops4__dm768_L16_loop4_F80M_ffnD1600_ffnW11392_dual_a50_nocross_gateperlayer_s44.yaml,44,Table 12 per-layer,1.0384,0.9349,0.5252,0.9793,0.1240,0.5135
+experiments_budapest,2026-11-08__14-54-57_c3b115fd5106f22a,8e7_loops4__dm768_L16_loop4_F80M_ffnD1600_ffnW11392_dual_a50_nocross_gateungated_s42.yaml,42,Table 12 update-only,1.0334,0.9306,0.5218,0.9793,0.1270,0.5128
+experiments_budapest,2026-11-08__17-55-00_52709f02b939b3d8,8e7_loops4__dm768_L16_loop4_F80M_ffnD1600_ffnW11392_dual_a50_nocross_gateungated_s43.yaml,43,Table 12 update-only,1.0327,0.9276,0.5283,0.9775,0.1289,0.5144
+experiments_budapest,2026-11-08__18-01-59_d910683f4bda3724,8e7_loops4__dm768_L16_loop4_F80M_ffnD1600_ffnW11392_dual_a50_nocross_gateungated_s44.yaml,44,Table 12 update-only,1.0341,0.9321,0.5241,0.9758,0.1113,0.5143
+experiments_budapest,2026-11-08__18-02-44_05bfa0a73abb1488,8e7_loops4__dm768_L16_loop4_F80M_ffnD64_ffnW17920_dual_a25_nocross_softcap1_s42.yaml,42,Table 11 Dual a25 capped F80M,1.0333,0.9317,0.5314,0.9816,0.0938,0.5156
+experiments_budapest,2026-11-08__19-53-33_69f0b8083329725f,8e7_loops4__dm768_L16_loop4_F80M_ffnD64_ffnW17920_dual_a25_nocross_softcap1_s44.yaml,44,Table 11 Dual a25 capped F80M,1.0321,0.9328,0.5229,0.9803,0.1201,0.5151
+experiments_budapest,2026-11-08__20-02-52_962518ab7962b802,8e7_loops4__dm768_L16_loop4_F80M_ffnD1600_ffnW11392_dual_a50_nocross_softcap1_s44.yaml,44,Table 11 Dual a50 capped F80M,1.0375,0.9358,0.5247,0.9860,0.1250,0.5194
+experiments_budapest,2026-11-08__20-02-52_a3216448d355aa21,8e7_loops4__dm768_L16_loop4_F80M_ffnD3264_ffnW4864_dual_a75_nocross_softcap1_s43.yaml,43,Table 11 Dual a75 capped F80M,1.0476,0.9487,0.5207,0.9861,0.1318,0.5166
+experiments_budapest,2026-11-08__20-02-52_b491d565dc173485,8e7_loops4__dm768_L16_loop4_F80M_ffnD3264_ffnW4864_dual_a75_nocross_softcap1_s42.yaml,42,Table 11 Dual a75 capped F80M,1.0455,0.9479,0.5135,1.0012,0.1201,0.5186
+experiments_budapest,2026-11-08__20-02-52_ddacdf083ad62ab3,8e7_loops4__dm768_L16_loop4_F80M_ffnD1600_ffnW11392_dual_a50_nocross_softcap1_s42.yaml,42,Table 11 Dual a50 capped F80M,1.0370,0.9371,0.5216,0.9909,0.0947,0.5184
+experiments_budapest,2026-11-08__20-21-07_70f5e668be05d58c,8e7_loops4__dm768_L16_loop4_F80M_ffnD3264_ffnW4864_dual_a75_nocross_softcap1_s44.yaml,44,Table 11 Dual a75 capped F80M,1.0462,0.9481,0.5213,0.9921,0.1143,0.5224
+experiments_budapest,2026-11-08__21-02-39_3cd575613a23a96c,16e7_loops4__dm768_L16_loop4_F160M_ffnD1600_ffnW37440_dual_a25_nocross_softcap1_s42.yaml,42,Table 11 Dual a25 capped F160M,1.0085,0.8979,0.5397,0.9599,0.1494,0.4966
+experiments_budapest,2026-11-09__02-06-53_58e936946390f46d,16e7_loops4__dm768_L16_loop4_F160M_ffnD1600_ffnW37440_dual_a25_nocross_softcap1_s43.yaml,43,Table 11 Dual a25 capped F160M,1.0052,0.8947,0.5480,0.9466,0.1572,0.4923
+experiments_budapest,2026-11-09__02-08-51_70453d9c73c91dd1,16e7_loops4__dm768_L16_loop4_F160M_ffnD1600_ffnW37440_dual_a25_nocross_softcap1_s44.yaml,44,Table 11 Dual a25 capped F160M,1.0072,0.8994,0.5409,0.9444,0.1455,0.4955
+experiments_budapest,2026-11-09__02-32-01_d0618229aa252141,16e7_loops4__dm768_L16_loop4_F160M_ffnD4864_ffnW24448_dual_a50_nocross_softcap1_s42.yaml,42,Table 11 Dual a50 capped F160M,1.0094,0.9027,0.5435,0.9490,0.1533,0.4929
+experiments_budapest,2026-11-09__04-53-38_b89a7b7bb14ae55b,16e7_loops4__dm768_L16_loop4_F160M_ffnD4864_ffnW24448_dual_a50_nocross_softcap1_s44.yaml,44,Table 11 Dual a50 capped F160M,1.0110,0.9015,0.5426,0.9510,0.1797,0.4870
+experiments_budapest,2026-11-09__05-19-15_453c9903b4d9c171,16e7_loops4__dm768_L16_loop4_F160M_ffnD8128_ffnW11392_dual_a75_nocross_softcap1_s42.yaml,42,Table 11 Dual a75 capped F160M,1.0192,0.9154,0.5371,0.9639,0.1826,0.4952
+experiments_budapest,2026-11-09__05-36-56_675c286540a3ddd5,16e7_loops4__dm768_L16_loop4_F160M_ffnD8128_ffnW11392_dual_a75_nocross_softcap1_s43.yaml,43,Table 11 Dual a75 capped F160M,1.0198,0.9129,0.5334,0.9716,0.1719,0.4927
+experiments_budapest,2026-11-09__05-45-51_48cbf50859b726fe,16e7_loops4__dm768_L16_loop4_F160M_ffnD8128_ffnW11392_dual_a75_nocross_softcap1_s44.yaml,44,Table 11 Dual a75 capped F160M,1.0197,0.9141,0.5296,0.9601,0.1680,0.4917
+experiments_budapest,2026-11-11__09-38-52_0f0bb2902547c8c4,16e7_loops2__dm768_L16_loop1_F160M_ffnW58432_purewide_attnmatched_s42.yaml,42,Table 11 PureWide F160M,1.0159,0.9199,0.5368,0.9714,0.1055,0.5107
+experiments_budapest,2026-11-11__09-40-24_d3076bf661b8ad87,16e7_loops2__dm768_L16_loop1_F160M_ffnW58432_purewide_attnmatched_s43.yaml,43,Table 11 PureWide F160M,1.0144,0.9170,0.5433,0.9650,0.1250,0.5030
+experiments_budapest,2026-11-13__19-20-24_b39d7a2c5ff7f61d,8e7_loops4__dm768_L16_loop4_F80M_ffnD1600_ffnW11392_dual_a50_nocross_tokenwise_s43.yaml,43,"Table 12 token-wise (uncapped, same code)",1.0403,0.9419,0.5260,0.9831,0.1045,0.5207
+experiments_budapest,2026-11-13__19-20-24_d14f6a13f661c149,8e7_loops4__dm768_L16_loop4_F80M_ffnD64_ffnW17920_dual_a25_nocross_softcap1_s43.yaml,43,Table 11 Dual a25 capped F80M,1.0306,0.9269,0.5309,0.9764,0.0986,0.5180
+experiments_budapest,2026-11-13__19-20-33_9025cbf57181fa06,8e7_loops4__dm768_L16_loop4_F80M_ffnD1600_ffnW11392_dual_a50_nocross_tokenwise_s42.yaml,42,"Table 12 token-wise (uncapped, same code)",1.0379,0.9415,0.5223,0.9866,0.0928,0.5230
+experiments_budapest,2026-11-13__19-55-25_1e26b251a2a2e237,8e7_loops2__dm768_L32_loop1_F80M_ffnW24576_purewide_s42.yaml,42,Table 3 L=32 PureWide (seeds),1.0078,0.9047,0.5475,0.9581,0.1367,0.4899
+experiments_budapest,2026-11-13__19-55-25_4bb55d1989de02cc,8e7_loops4__dm768_L32_loop4_F80M_dual_a50_nocross_softcap1_s42.yaml,42,Table 3 L=32 Dual capped (seeds),1.0189,0.9113,0.5238,0.9616,0.1895,0.4928
+experiments_budapest,2026-11-13__19-55-25_86893d353cf0455d,8e7_loops2__dm768_L32_loop1_F80M_ffnW24576_purewide_s44.yaml,44,Table 3 L=32 PureWide (seeds),1.0078,0.9011,0.5501,0.9555,0.1592,0.4885
+experiments_budapest,2026-11-13__19-55-25_cfacd3a26bf6ac6d,8e7_loops4__dm768_L32_loop4_F80M_dual_a50_nocross_softcap1_s44.yaml,44,Table 3 L=32 Dual capped (seeds),1.0239,0.9188,0.5291,0.9680,0.1953,0.4943
+experiments_budapest,2026-11-14__18-43-23_d14f6a13f661c149,8e7_loops4__dm768_L16_loop4_F80M_ffnD64_ffnW17920_dual_a25_nocross_softcap1_s43.yaml,43,,1.0330,0.9338,0.5202,0.9821,0.1045,0.5173
+experiments_budapest,2026-11-14__19-57-28_9025cbf57181fa06,8e7_loops4__dm768_L16_loop4_F80M_ffnD1600_ffnW11392_dual_a50_nocross_tokenwise_s42.yaml,42,,1.0385,0.9432,0.5221,0.9880,0.0850,0.5236
+experiments_budapest,2026-11-14__20-54-13_0e3b90d97ed08ebe,8e7_loops4__dm768_L16_loop4_F80M_ffnD1600_ffnW11392_dual_a50_nocross_tokenwise_s44.yaml,44,"Table 12 token-wise (uncapped, same code)",1.0367,0.9378,0.5197,0.9808,0.0967,0.5172
+experiments_budapest,2026-11-14__20-54-14_b39d7a2c5ff7f61d,8e7_loops4__dm768_L16_loop4_F80M_ffnD1600_ffnW11392_dual_a50_nocross_tokenwise_s43.yaml,43,,1.0386,0.9417,0.5259,0.9876,0.0879,0.5248
+experiments_budapest,2026-11-14__20-55-00_4bb55d1989de02cc,8e7_loops4__dm768_L32_loop4_F80M_dual_a50_nocross_softcap1_s42.yaml,42,,1.0185,0.9140,0.5339,0.9659,0.1426,0.4928
+experiments_budapest,2026-11-14__20-59-10_cfacd3a26bf6ac6d,8e7_loops4__dm768_L32_loop4_F80M_dual_a50_nocross_softcap1_s44.yaml,44,,1.0239,0.9189,0.5321,0.9671,0.1699,0.4944
+experiments_budapest,2026-11-14__21-00-29_1e26b251a2a2e237,8e7_loops2__dm768_L32_loop1_F80M_ffnW24576_purewide_s42.yaml,42,,1.0084,0.9045,0.5500,0.9525,0.1553,0.4928
+experiments_budapest,2026-11-14__21-03-42_86893d353cf0455d,8e7_loops2__dm768_L32_loop1_F80M_ffnW24576_purewide_s44.yaml,44,,1.0085,0.9019,0.5444,0.9558,0.1562,0.4933
+experiments_budapest,2026-11-15__04-14-40_0c6c98afb08018a4,8e7_loops4__dm768_L16_loop4_F80M_ffnD1600_ffnW11392_dual_a50_nocross_gateungated_cap_s42.yaml,42,update-only + cap F80M (1 seed),1.0365,0.9345,0.5285,0.9809,0.1055,0.5104
+experiments_budapest,2026-11-15__04-14-40_7f2a1fcfe095a5ca,8e7_loops4__dm768_L16_loop4_F80M_ffnD64_ffnW17920_dual_a25_nocross_gateungated_s42.yaml,42,update-only a25 F80M (1 seed),1.0298,0.9310,0.5275,0.9786,0.1191,0.5140
+experiments_budapest,2026-11-15__08-19-37_06837177f6d1d990,8e7_loops4__dm768_L32_loop4_F80M_dual_a50_nocross_gateungated_s42.yaml,42,update-only L=32 (1 seed),1.0076,0.8985,0.5465,0.9435,0.1865,0.4803
+experiments_budapest,2026-11-15__08-19-37_8630e254a9c2fd8a,16e7_loops4__dm768_L16_loop4_F160M_ffnD4864_ffnW24448_dual_a50_nocross_gateungated_s42.yaml,42,update-only a50 F160M (1 seed),1.0071,0.8974,0.5461,0.9536,0.1436,0.4964
+experiments_budapest,2026-11-15__08-19-37_c80eac6417afc351,8e7_loops4__dm768_L32_loop4_F80M_dual_a50_nocross_gateungated_cap_s42.yaml,42,update-only + cap L=32 (1 seed),1.0122,0.9038,0.5438,0.9611,0.1953,0.4926

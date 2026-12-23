@@ -1,0 +1,30 @@
+{"config": "F80M PureWide", "params_M": 719.0, "train_tok_s": 37902, "train_step_ms": 108.1, "prefill_ms": 35.9, "peak_mem_GB": 11.6, "gpu": "NVIDIA A100-SXM-64GB", "torch": "2.10.0+cu126"}
+{"config": "F80M PureLoop K2", "params_M": 398.2, "train_tok_s": 30833, "train_step_ms": 132.8, "prefill_ms": 42.0, "peak_mem_GB": 12.4, "gpu": "NVIDIA A100-SXM-64GB", "torch": "2.10.0+cu126"}
+{"config": "F80M PureLoop K3", "params_M": 294.4, "train_tok_s": 26916, "train_step_ms": 152.2, "prefill_ms": 48.6, "peak_mem_GB": 13.5, "gpu": "NVIDIA A100-SXM-64GB", "torch": "2.10.0+cu126"}
+{"config": "F80M PureLoop K4", "params_M": 237.7, "train_tok_s": 23185, "train_step_ms": 176.7, "prefill_ms": 56.2, "peak_mem_GB": 14.5, "gpu": "NVIDIA A100-SXM-64GB", "torch": "2.10.0+cu126"}
+{"config": "F80M Dual a25 K2", "params_M": 643.6, "train_tok_s": 26492, "train_step_ms": 154.6, "prefill_ms": 47.3, "peak_mem_GB": 13.9, "gpu": "NVIDIA A100-SXM-64GB", "torch": "2.10.0+cu126"}
+{"config": "F80M Dual a50 K2", "params_M": 558.7, "train_tok_s": 26796, "train_step_ms": 152.9, "prefill_ms": 46.8, "peak_mem_GB": 13.7, "gpu": "NVIDIA A100-SXM-64GB", "torch": "2.10.0+cu126"}
+{"config": "F80M Dual a25 K3", "params_M": 615.3, "train_tok_s": 23306, "train_step_ms": 175.8, "prefill_ms": 53.4, "peak_mem_GB": 15.1, "gpu": "NVIDIA A100-SXM-64GB", "torch": "2.10.0+cu126"}
+{"config": "F80M Dual a25 K4", "params_M": 605.8, "train_tok_s": 20425, "train_step_ms": 200.5, "prefill_ms": 60.6, "peak_mem_GB": 16.5, "gpu": "NVIDIA A100-SXM-64GB", "torch": "2.10.0+cu126"}
+{"config": "F80M Dual a50 K3", "params_M": 511.5, "train_tok_s": 23026, "train_step_ms": 177.9, "prefill_ms": 53.8, "peak_mem_GB": 15.0, "gpu": "NVIDIA A100-SXM-64GB", "torch": "2.10.0+cu126"}
+{"config": "F80M Dual a75 K3", "params_M": 398.2, "train_tok_s": 23373, "train_step_ms": 175.2, "prefill_ms": 53.3, "peak_mem_GB": 14.6, "gpu": "NVIDIA A100-SXM-64GB", "torch": "2.10.0+cu126"}
+{"config": "F80M Dual a75 K2", "params_M": 483.2, "train_tok_s": 25644, "train_step_ms": 159.7, "prefill_ms": 46.7, "peak_mem_GB": 13.6, "gpu": "NVIDIA A100-SXM-64GB", "torch": "2.10.0+cu126"}
+{"config": "F80M Dual a50 K4", "params_M": 483.2, "train_tok_s": 20505, "train_step_ms": 199.8, "prefill_ms": 60.9, "peak_mem_GB": 16.2, "gpu": "NVIDIA A100-SXM-64GB", "torch": "2.10.0+cu126"}
+{"config": "F160M PureWide", "params_M": 1360.8, "train_tok_s": 23074, "train_step_ms": 177.5, "prefill_ms": 61.6, "peak_mem_GB": 20.5, "gpu": "NVIDIA A100-SXM-64GB", "torch": "2.10.0+cu126"}
+{"config": "F80M PureWide compute-matched", "params_M": 926.6, "train_tok_s": 31437, "train_step_ms": 130.3, "prefill_ms": 44.5, "peak_mem_GB": 14.3, "gpu": "NVIDIA A100-SXM-64GB", "torch": "2.10.0+cu126"}
+{"config": "F80M Dual a75 K4", "params_M": 360.5, "train_tok_s": 20756, "train_step_ms": 197.3, "prefill_ms": 60.2, "peak_mem_GB": 15.8, "gpu": "NVIDIA A100-SXM-64GB", "torch": "2.10.0+cu126"}
+{"config": "F80M PureLoop K4 compute-matched", "params_M": 256.6, "train_tok_s": 22212, "train_step_ms": 184.4, "prefill_ms": 57.9, "peak_mem_GB": 15.4, "gpu": "NVIDIA A100-SXM-64GB", "torch": "2.10.0+cu126"}
+{"config": "F160M PureLoop K2", "params_M": 719.0, "train_tok_s": 19893, "train_step_ms": 205.9, "prefill_ms": 66.3, "peak_mem_GB": 19.9, "gpu": "NVIDIA A100-SXM-64GB", "torch": "2.10.0+cu126"}
+{"config": "F160M Dual a25 K2", "params_M": 1200.4, "train_tok_s": 18543, "train_step_ms": 220.9, "prefill_ms": 72.1, "peak_mem_GB": 21.8, "gpu": "NVIDIA A100-SXM-64GB", "torch": "2.10.0+cu126"}
+{"config": "F160M PureLoop K3", "params_M": 502.0, "train_tok_s": 18503, "train_step_ms": 221.4, "prefill_ms": 73.5, "peak_mem_GB": 20.6, "gpu": "NVIDIA A100-SXM-64GB", "torch": "2.10.0+cu126"}
+{"config": "F160M PureLoop K4", "params_M": 398.2, "train_tok_s": 15977, "train_step_ms": 256.4, "prefill_ms": 80.9, "peak_mem_GB": 21.7, "gpu": "NVIDIA A100-SXM-64GB", "torch": "2.10.0+cu126"}
+{"config": "F160M Dual a25 K3", "params_M": 1153.2, "train_tok_s": 16635, "train_step_ms": 246.2, "prefill_ms": 79.4, "peak_mem_GB": 23.1, "gpu": "NVIDIA A100-SXM-64GB", "torch": "2.10.0+cu126"}
+{"config": "F160M Dual a50 K3", "params_M": 936.1, "train_tok_s": 16611, "train_step_ms": 246.6, "prefill_ms": 77.3, "peak_mem_GB": 22.6, "gpu": "NVIDIA A100-SXM-64GB", "torch": "2.10.0+cu126"}
+{"config": "F160M Dual a25 K4", "params_M": 1124.9, "train_tok_s": 15318, "train_step_ms": 267.4, "prefill_ms": 85.8, "peak_mem_GB": 24.3, "gpu": "NVIDIA A100-SXM-64GB", "torch": "2.10.0+cu126"}
+{"config": "F160M Dual a50 K2", "params_M": 1040.0, "train_tok_s": 17811, "train_step_ms": 230.0, "prefill_ms": 71.9, "peak_mem_GB": 22.2, "gpu": "NVIDIA A100-SXM-64GB", "torch": "2.10.0+cu126"}
+{"config": "F160M Dual a75 K2", "params_M": 879.5, "train_tok_s": 17906, "train_step_ms": 228.8, "prefill_ms": 71.5, "peak_mem_GB": 21.2, "gpu": "NVIDIA A100-SXM-64GB", "torch": "2.10.0+cu126"}
+{"config": "F160M Dual a50 K4", "params_M": 879.5, "train_tok_s": 15114, "train_step_ms": 271.0, "prefill_ms": 84.9, "peak_mem_GB": 23.6, "gpu": "NVIDIA A100-SXM-64GB", "torch": "2.10.0+cu126"}
+{"config": "F160M Dual a75 K4", "params_M": 643.6, "train_tok_s": 14272, "train_step_ms": 287.0, "prefill_ms": 85.2, "peak_mem_GB": 23.3, "gpu": "NVIDIA A100-SXM-64GB", "torch": "2.10.0+cu126"}
+{"config": "F160M Dual a75 K3", "params_M": 719.1, "train_tok_s": 16096, "train_step_ms": 254.5, "prefill_ms": 78.2, "peak_mem_GB": 22.1, "gpu": "NVIDIA A100-SXM-64GB", "torch": "2.10.0+cu126"}
+{"config": "F160M PureWide compute-matched", "params_M": 1558.9, "train_tok_s": 20555, "train_step_ms": 199.3, "prefill_ms": 69.4, "peak_mem_GB": 23.9, "gpu": "NVIDIA A100-SXM-64GB", "torch": "2.10.0+cu126"}
+{"config": "F160M PureLoop K4 compute-matched", "params_M": 417.0, "train_tok_s": 15720, "train_step_ms": 260.6, "prefill_ms": 83.3, "peak_mem_GB": 22.5, "gpu": "NVIDIA A100-SXM-64GB", "torch": "2.10.0+cu126"}

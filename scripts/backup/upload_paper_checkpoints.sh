@@ -24,19 +24,22 @@
 # `rclone copy` skips objects already present, so this is safe to re-run and
 # is chained until everything is up (the serial partition caps jobs at 4h):
 #
-#   sbatch scripts/backup/upload_paper_checkpoints.sh fraunhofer:<bucket>/<prefix>
+#   sbatch scripts/backup/upload_paper_checkpoints.sh fraunhofer:<bucket>/<prefix> [layout.tsv]
+#
+# The default layout is paper_checkpoints_layout.tsv; review_round_layout.tsv holds the
+# review-round runs (Nov 2026). Used: fraunhofer:janus-dualpath/paper_checkpoints
 set -uo pipefail
 
 DEST="${1:?usage: upload_paper_checkpoints.sh <remote:bucket/prefix>}"
 REPO="/leonardo_work/AIFAC_S07_154/mfrey/modalities"
 SCRATCH="/leonardo_scratch/large/userexternal/mfrey000"
-LAYOUT="${REPO}/scripts/backup/paper_checkpoints_layout.tsv"
+LAYOUT="${2:-${REPO}/scripts/backup/paper_checkpoints_layout.tsv}"
 RCLONE="${HOME}/bin/rclone"
 OPTS=(--transfers 8 --checkers 16 --s3-chunk-size 64M --s3-upload-concurrency 4
       --retries 5 --low-level-retries 20 --stats 5m --stats-one-line)
 
 cd "${REPO}" || exit 1
-"${RCLONE}" copyto "${LAYOUT}" "${DEST}/paper_checkpoints_layout.tsv" "${OPTS[@]}"
+"${RCLONE}" copyto "${LAYOUT}" "${DEST}/$(basename "${LAYOUT}")" "${OPTS[@]}"
 "${RCLONE}" copyto "${REPO}/scripts/backup/README_s3.md" "${DEST}/README.md" "${OPTS[@]}"
 
 fail=0

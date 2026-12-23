@@ -106,3 +106,20 @@ F80M depth sweep, PureWide vs DualPath+cap (tab:depth-sweep). L16 rows: see L16_
 | `L8_Dual_a50_loop4_cap1` | tab:depth-sweep | `experiments_budapest/2026-09-14__01-39-55_a60bd94f927862fe` |
 | `L32_PureWide` | tab:depth-sweep | `experiments_budapest/2026-09-10__05-47-34_4c2694a69d16531d` |
 | `L32_Dual_a50_loop4_cap1` | tab:depth-sweep | `experiments_budapest/2026-09-13__03-54-08_e2578e41d2128d01` |
+
+## `review_round/`
+
+Runs trained in Nov 2026 for the review round (layout: `review_round_layout.tsv`, one row per run,
+`<arm>_s<seed>`). Arms as in `scripts/evaluation/render_review_tables.py`:
+
+| arm | what |
+|---|---|
+| `pw_cm_F80`, `pw_cm_F160` | PureWide widened to Dual K=4's total FLOPs incl. attention scores (compute-matched) |
+| `pl_cm_F80`, `pl_cm_F160` | PureLoop K=4, compute-matched |
+| `cap_a{25,50,75}_F{80,160}` | Dual K=4 with gate cap c=1 (seed 43 of a50 is in `softcap/`) |
+| `gate_tokenwise`, `gate_fixed`, `gate_perlayer`, `gate_ungated` | gate controls trained from scratch (F80M, a50, K=4, no cap): token-wise, static 0.5/0.5, per-layer, update-only |
+| `l32_dual_cap`, `l32_purewide` | L=32 seeds 42/44 (seed 43 is in `depth_sweep_F80M/`) |
+| `ungated_*` | update-only gating: +cap at F80M, a25 at F80M, a50 at F160M, L=32 with and without cap (1 seed each) |
+
+Where a run was trained twice (a normal-QOS copy and a bprod-bundle fallback copy of the same seed), the
+copy that started first is the one used in the tables and uploaded here.

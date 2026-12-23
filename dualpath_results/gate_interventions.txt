@@ -1,0 +1,17 @@
+15 checkpoints with a learned baseline
+
+Loss increase over learned gates (mean +- sd across checkpoints, n)
+  ratio_shuffle  +0.100*** (+-0.037, 15/15 > 0) | +0.315*** (+-0.132, 15/15 > 0) | +0.239*** (+-0.106, 15/15 > 0)
+  ratio_mean     +0.037*** (+-0.018, 15/15 > 0) | +0.165*** (+-0.088, 15/15 > 0) | +0.141*** (+-0.065, 15/15 > 0)
+  sum_shuffle    +0.596*** (+-0.068, 15/15 > 0) | +1.047*** (+-0.134, 15/15 > 0) | +0.727*** (+-0.134, 15/15 > 0)
+  sum_mean       +0.212*** (+-0.063, 15/15 > 0) | +0.492*** (+-0.172, 15/15 > 0) | +0.258*** (+-0.061, 15/15 > 0)
+
+Class-specific excess over random control (paired Wilcoxon across checkpoints)
+  Arith. forced wide       vs count-matched         +0.373*** (p=6.1e-05, n=15) | +0.002 (p=0.762, n=15) | +0.257*** (p=6.1e-05, n=15)
+  Arith. forced wide       vs perturbation-matched  +0.409*** (p=6.1e-05, n=15) | +0.012* (p=0.0353, n=15) | +0.250*** (p=6.1e-05, n=15)
+  Func. words forced deep  vs count-matched         +0.021 (p=0.389, n=15) | +0.060* (p=0.0103, n=15) | +0.144** (p=0.00836, n=15)
+  Func. words forced deep  vs perturbation-matched  -0.035 (p=0.121, n=15) | +0.027 (p=0.208, n=15) | +0.065* (p=0.0479, n=15)
+
+  Arith. forced wide: mean |delta g| target 0.949 vs matched control 0.946
+
+  Func. words forced deep: mean |delta g| target 1.087 vs matched control 1.086

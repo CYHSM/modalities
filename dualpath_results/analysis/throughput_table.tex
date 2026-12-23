@@ -1,0 +1,34 @@
+\begin{table}[t]
+\centering
+\caption{\rev{\textbf{Measured throughput on identical hardware.} One NVIDIA A100-64GB, bf16, blocks compiled as in training, one sequence of $T{=}4096$ tokens. Training: forward+backward tokens/s (no optimizer step); prefill: no-grad forward latency. Relative values are with respect to \textsc{PureWide} of the same budget. The cluster wall-clock times of Table~\ref{tab:configs-f80m} were measured on 64 GPUs with FSDP, where communication of the larger \textsc{PureWide} parameters also matters, and on shared nodes.}}
+\label{tab:throughput}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{l rrr rrr}
+\toprule
+ & \multicolumn{3}{c}{$F_M = 80$M} & \multicolumn{3}{c}{$F_M = 160$M} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Config & Params & Train tok/s & Prefill ms & Params & Train tok/s & Prefill ms \\
+\midrule
+\textsc{PureWide} & 719M & 37.9k (1.00$\times$) & 35.9 (1.00$\times$) & 1361M & 23.1k (1.00$\times$) & 61.6 (1.00$\times$) \\
+\textsc{PureWide} (compute-matched) & 927M & 31.4k (0.83$\times$) & 44.5 (1.24$\times$) & 1559M & 20.6k (0.89$\times$) & 69.4 (1.13$\times$) \\
+\midrule
+\textsc{PureLoop} $K{=}2$ & 398M & 30.8k (0.81$\times$) & 42.0 (1.17$\times$) & 719M & 19.9k (0.86$\times$) & 66.3 (1.08$\times$) \\
+\textsc{PureLoop} $K{=}3$ & 294M & 26.9k (0.71$\times$) & 48.6 (1.35$\times$) & 502M & 18.5k (0.80$\times$) & 73.5 (1.19$\times$) \\
+\textsc{PureLoop} $K{=}4$ & 238M & 23.2k (0.61$\times$) & 56.2 (1.57$\times$) & 398M & 16.0k (0.69$\times$) & 80.9 (1.31$\times$) \\
+\textsc{PureLoop} $K{=}4$ (compute-matched) & 257M & 22.2k (0.59$\times$) & 57.9 (1.61$\times$) & 417M & 15.7k (0.68$\times$) & 83.3 (1.35$\times$) \\
+\midrule
+\textsc{Dual} $\alpha{=}25$, $K{=}2$ & 644M & 26.5k (0.70$\times$) & 47.3 (1.32$\times$) & 1200M & 18.5k (0.80$\times$) & 72.1 (1.17$\times$) \\
+\textsc{Dual} $\alpha{=}25$, $K{=}3$ & 615M & 23.3k (0.61$\times$) & 53.4 (1.49$\times$) & 1153M & 16.6k (0.72$\times$) & 79.4 (1.29$\times$) \\
+\textsc{Dual} $\alpha{=}25$, $K{=}4$ & 606M & 20.4k (0.54$\times$) & 60.6 (1.69$\times$) & 1125M & 15.3k (0.66$\times$) & 85.8 (1.39$\times$) \\
+\textsc{Dual} $\alpha{=}50$, $K{=}2$ & 559M & 26.8k (0.71$\times$) & 46.8 (1.30$\times$) & 1040M & 17.8k (0.77$\times$) & 71.9 (1.17$\times$) \\
+\textsc{Dual} $\alpha{=}50$, $K{=}3$ & 512M & 23.0k (0.61$\times$) & 53.8 (1.50$\times$) & 936M & 16.6k (0.72$\times$) & 77.3 (1.25$\times$) \\
+\textsc{Dual} $\alpha{=}50$, $K{=}4$ & 483M & 20.5k (0.54$\times$) & 60.9 (1.70$\times$) & 880M & 15.1k (0.66$\times$) & 84.9 (1.38$\times$) \\
+\textsc{Dual} $\alpha{=}75$, $K{=}2$ & 483M & 25.6k (0.68$\times$) & 46.7 (1.30$\times$) & 880M & 17.9k (0.78$\times$) & 71.5 (1.16$\times$) \\
+\textsc{Dual} $\alpha{=}75$, $K{=}3$ & 398M & 23.4k (0.62$\times$) & 53.3 (1.48$\times$) & 719M & 16.1k (0.70$\times$) & 78.2 (1.27$\times$) \\
+\textsc{Dual} $\alpha{=}75$, $K{=}4$ & 360M & 20.8k (0.55$\times$) & 60.2 (1.68$\times$) & 644M & 14.3k (0.62$\times$) & 85.2 (1.38$\times$) \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

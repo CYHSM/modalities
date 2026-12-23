@@ -123,17 +123,16 @@ with `hf_checkpoint/` inside it and the OLMES output in `hf_checkpoint/olmes_eva
   checkpoints have. Sep checkpoints are exported as `ModalitiesHFAdapter`, so the analyses need
   porting before they can run on them.
 
-## Status (2026-11-06)
+## Status (2026-12-23)
 
-- Done: L16 sweeps at F80M and F160M (3 seeds each; the F80M seed-2/3 checkpoints survive only
-  as metrics), soft cap (F80M/F160M), depth L8/16/32. The S3 backup of every final checkpoint is
-  complete.
-- 2026-11-06: data moved to scratch and verified. The soft-cap smoke test passed (200 steps,
-  checkpoints written). The rebuilt OLMES env reproduces the published soft-cap F80M numbers
-  exactly (C4 1.0361, Wiki 0.9332, math BPB 0.5116, GSM8K 0.1348; output in
-  `hf_checkpoint_recheck/olmes_eval_18360_recheck` of run `2026-09-14__01-44-11_4767e14501931d3a`).
-- Stalled: L64 dual (soft cap) and PureWide, both at step 12852/18360 (the D21_101 lockout).
-  Resume with `run_warmstart.sh`; each needs about 25h more.
-- Missing from git: the Table 4 token-class override analysis (Wilcoxon over 18 checkpoints).
+- **Read `HANDOVER.md`** for results, open work and where everything is.
+- The Leonardo allocation ended 2026-12-01: no training or eval possible there any more.
+- All evals are exported to `dualpath_results/` (`runs.jsonl`: final metrics of all 130 runs, tagged
+  with the table they feed); the paper can be finished without the cluster.
+- Final checkpoints are on S3 (`fraunhofer:janus-dualpath/paper_checkpoints/`), including
+  `review_round/` for the Nov 2026 runs (`scripts/backup/review_round_layout.tsv`).
+- Never finished: L64 dual (soft cap) and PureWide (stalled at step 12852 in Sep).
+- Best variant found: update-only gating (`gate_residual: "ungated"`), stable at L=32 without the cap
+  (single seed); see HANDOVER.md section 3.4.
 - Other branches: `auto-downstream-eval` (parent of this one), `hpc-leonardo-emnlp-final` (May
   sweep configs, original analysis), `loopotron` (a separate Nemotron looping project, unrelated).
