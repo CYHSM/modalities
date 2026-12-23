@@ -1,0 +1,12 @@
+config_files/janus/switch/sw_F80M_L16_dual_K2_a25_s42.yaml
+config_files/janus/switch/sw_F80M_L16_dual_K2_a50_s42.yaml
+config_files/janus/switch/sw_F80M_L16_dual_K2_a75_s42.yaml
+config_files/janus/switch/sw_F80M_L16_dual_K3_a25_s42.yaml
+config_files/janus/switch/sw_F80M_L16_dual_K3_a50_s42.yaml
+config_files/janus/switch/sw_F80M_L16_dual_K3_a75_s42.yaml
+config_files/janus/switch/sw_F160M_L16_dual_K2_a25_s42.yaml
+config_files/janus/switch/sw_F160M_L16_dual_K2_a50_s42.yaml
+config_files/janus/switch/sw_F160M_L16_dual_K2_a75_s42.yaml
+config_files/janus/switch/sw_F160M_L16_dual_K3_a25_s42.yaml
+config_files/janus/switch/sw_F160M_L16_dual_K3_a50_s42.yaml
+config_files/janus/switch/sw_F160M_L16_dual_K3_a75_s42.yaml

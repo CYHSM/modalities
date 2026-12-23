@@ -1,0 +1,67 @@
+group	config	level	L	arm	K	alpha	seed	f_d	f_w	total_GFLOPs	x_budget	status	experiment	s3_folder
+depth	sw_F80M_L32_dual_K4_a50_s42.yaml	F80M	32	dual	4	50	42	1600	11392	3.526	0.989	reuse	2026-11-15__08-19-37_06837177f6d1d990	review_round/ungated_l32_s42
+depth	sw_F80M_L32_purewide_s42.yaml	F80M	32	purewide	1		42	0	32704	3.570	1.002	new		
+depth	sw_F80M_L32_dual_K4_a50_s43.yaml	F80M	32	dual	4	50	43	1600	11392	3.526	0.989	new		
+depth	sw_F80M_L32_purewide_s43.yaml	F80M	32	purewide	1		43	0	32704	3.570	1.002	new		
+depth	sw_F80M_L32_dual_K4_a50_s44.yaml	F80M	32	dual	4	50	44	1600	11392	3.526	0.989	new		
+depth	sw_F80M_L32_purewide_s44.yaml	F80M	32	purewide	1		44	0	32704	3.570	1.002	new		
+depth	sw_F80M_L8_dual_K4_a50_s42.yaml	F80M	8	dual	4	50	42	1600	11392	0.882	0.989	new		
+depth	sw_F80M_L8_purewide_s42.yaml	F80M	8	purewide	1		42	0	32704	0.893	1.002	new		
+depth	sw_F80M_L8_dual_K4_a50_s43.yaml	F80M	8	dual	4	50	43	1600	11392	0.882	0.989	new		
+depth	sw_F80M_L8_purewide_s43.yaml	F80M	8	purewide	1		43	0	32704	0.893	1.002	new		
+depth	sw_F80M_L8_dual_K4_a50_s44.yaml	F80M	8	dual	4	50	44	1600	11392	0.882	0.989	new		
+depth	sw_F80M_L8_purewide_s44.yaml	F80M	8	purewide	1		44	0	32704	0.893	1.002	new		
+main	sw_F160M_L16_dual_K4_a25_s42.yaml	F160M	16	dual	4	25	42	1600	37440	3.042	0.998	new		
+main	sw_F160M_L16_dual_K4_a50_s42.yaml	F160M	16	dual	4	50	42	4864	24448	3.047	1.000	reuse	2026-11-15__08-19-37_8630e254a9c2fd8a	review_round/ungated_F160_s42
+main	sw_F160M_L16_dual_K4_a75_s42.yaml	F160M	16	dual	4	75	42	8128	11392	3.047	1.000	new		
+main	sw_F160M_L16_purewide_s42.yaml	F160M	16	purewide	1		42	0	58432	3.050	1.001	reuse	2026-11-11__09-38-52_0f0bb2902547c8c4	review_round/pw_cm_F160_s42
+main	sw_F160M_L16_pureloop_K4_s42.yaml	F160M	16	pureloop	4		42	11968	0	3.064	1.006	reuse	2026-11-08__06-13-03_f12c1411eab47516	review_round/pl_cm_F160_s42
+main	sw_F160M_L16_pureloop_K3_s42.yaml	F160M	16	pureloop	3		42	17024	0	3.048	1.001	new		
+main	sw_F160M_L16_pureloop_K2_s42.yaml	F160M	16	pureloop	2		42	27392	0	3.051	1.002	new		
+main	sw_F160M_L16_dual_K4_a25_s43.yaml	F160M	16	dual	4	25	43	1600	37440	3.042	0.998	new		
+main	sw_F160M_L16_dual_K4_a50_s43.yaml	F160M	16	dual	4	50	43	4864	24448	3.047	1.000	new		
+main	sw_F160M_L16_dual_K4_a75_s43.yaml	F160M	16	dual	4	75	43	8128	11392	3.047	1.000	new		
+main	sw_F160M_L16_purewide_s43.yaml	F160M	16	purewide	1		43	0	58432	3.050	1.001	reuse	2026-11-11__09-40-24_d3076bf661b8ad87	review_round/pw_cm_F160_s43
+main	sw_F160M_L16_pureloop_K4_s43.yaml	F160M	16	pureloop	4		43	11968	0	3.064	1.006	reuse	2026-11-08__06-26-40_bc00629ab4f6c455	review_round/pl_cm_F160_s43
+main	sw_F160M_L16_pureloop_K3_s43.yaml	F160M	16	pureloop	3		43	17024	0	3.048	1.001	new		
+main	sw_F160M_L16_pureloop_K2_s43.yaml	F160M	16	pureloop	2		43	27392	0	3.051	1.002	new		
+main	sw_F160M_L16_dual_K4_a25_s44.yaml	F160M	16	dual	4	25	44	1600	37440	3.042	0.998	new		
+main	sw_F160M_L16_dual_K4_a50_s44.yaml	F160M	16	dual	4	50	44	4864	24448	3.047	1.000	new		
+main	sw_F160M_L16_dual_K4_a75_s44.yaml	F160M	16	dual	4	75	44	8128	11392	3.047	1.000	new		
+main	sw_F160M_L16_purewide_s44.yaml	F160M	16	purewide	1		44	0	58432	3.050	1.001	reuse	2026-11-08__06-04-20_75fa156f066af0b9	review_round/pw_cm_F160_s44
+main	sw_F160M_L16_pureloop_K4_s44.yaml	F160M	16	pureloop	4		44	11968	0	3.064	1.006	reuse	2026-11-08__07-01-20_e89446ef5a480dc5	review_round/pl_cm_F160_s44
+main	sw_F160M_L16_pureloop_K3_s44.yaml	F160M	16	pureloop	3		44	17024	0	3.048	1.001	new		
+main	sw_F160M_L16_pureloop_K2_s44.yaml	F160M	16	pureloop	2		44	27392	0	3.051	1.002	new		
+main	sw_F80M_L16_dual_K4_a25_s42.yaml	F80M	16	dual	4	25	42	64	17920	1.782	1.000	reuse	2026-11-15__04-14-40_7f2a1fcfe095a5ca	review_round/ungated_a25_F80_s42
+main	sw_F80M_L16_dual_K4_a50_s42.yaml	F80M	16	dual	4	50	42	1600	11392	1.763	0.989	reuse	2026-11-08__14-54-57_c3b115fd5106f22a	review_round/gate_ungated_s42
+main	sw_F80M_L16_dual_K4_a75_s42.yaml	F80M	16	dual	4	75	42	3264	4864	1.763	0.989	new		
+main	sw_F80M_L16_purewide_s42.yaml	F80M	16	purewide	1		42	0	32704	1.785	1.002	reuse	2026-11-08__05-29-54_0773225fe3cee2c1	review_round/pw_cm_F80_s42
+main	sw_F80M_L16_pureloop_K4_s42.yaml	F80M	16	pureloop	4		42	5504	0	1.799	1.010	reuse	2026-11-08__05-34-35_2d74843bfe6ede4e	review_round/pl_cm_F80_s42
+main	sw_F80M_L16_pureloop_K3_s42.yaml	F80M	16	pureloop	3		42	8512	0	1.788	1.004	new		
+main	sw_F80M_L16_pureloop_K2_s42.yaml	F80M	16	pureloop	2		42	14528	0	1.787	1.003	new		
+main	sw_F80M_L16_dual_K4_a25_s43.yaml	F80M	16	dual	4	25	43	64	17920	1.782	1.000	new		
+main	sw_F80M_L16_dual_K4_a50_s43.yaml	F80M	16	dual	4	50	43	1600	11392	1.763	0.989	reuse	2026-11-08__17-55-00_52709f02b939b3d8	review_round/gate_ungated_s43
+main	sw_F80M_L16_dual_K4_a75_s43.yaml	F80M	16	dual	4	75	43	3264	4864	1.763	0.989	new		
+main	sw_F80M_L16_purewide_s43.yaml	F80M	16	purewide	1		43	0	32704	1.785	1.002	reuse	2026-11-08__05-33-20_23005f528a79a078	review_round/pw_cm_F80_s43
+main	sw_F80M_L16_pureloop_K4_s43.yaml	F80M	16	pureloop	4		43	5504	0	1.799	1.010	reuse	2026-11-08__05-42-16_28745c6c20619aad	review_round/pl_cm_F80_s43
+main	sw_F80M_L16_pureloop_K3_s43.yaml	F80M	16	pureloop	3		43	8512	0	1.788	1.004	new		
+main	sw_F80M_L16_pureloop_K2_s43.yaml	F80M	16	pureloop	2		43	14528	0	1.787	1.003	new		
+main	sw_F80M_L16_dual_K4_a25_s44.yaml	F80M	16	dual	4	25	44	64	17920	1.782	1.000	new		
+main	sw_F80M_L16_dual_K4_a50_s44.yaml	F80M	16	dual	4	50	44	1600	11392	1.763	0.989	reuse	2026-11-08__18-01-59_d910683f4bda3724	review_round/gate_ungated_s44
+main	sw_F80M_L16_dual_K4_a75_s44.yaml	F80M	16	dual	4	75	44	3264	4864	1.763	0.989	new		
+main	sw_F80M_L16_purewide_s44.yaml	F80M	16	purewide	1		44	0	32704	1.785	1.002	reuse	2026-11-08__05-33-42_7922ee0611c322a3	review_round/pw_cm_F80_s44
+main	sw_F80M_L16_pureloop_K4_s44.yaml	F80M	16	pureloop	4		44	5504	0	1.799	1.010	reuse	2026-11-08__05-43-35_127970a9aa30e159	review_round/pl_cm_F80_s44
+main	sw_F80M_L16_pureloop_K3_s44.yaml	F80M	16	pureloop	3		44	8512	0	1.788	1.004	new		
+main	sw_F80M_L16_pureloop_K2_s44.yaml	F80M	16	pureloop	2		44	14528	0	1.787	1.003	new		
+sweep	sw_F80M_L16_dual_K2_a25_s42.yaml	F80M	16	dual	2	25	42	2176	21056	1.784	1.001	new		
+sweep	sw_F80M_L16_dual_K2_a50_s42.yaml	F80M	16	dual	2	50	42	5888	13568	1.784	1.001	new		
+sweep	sw_F80M_L16_dual_K2_a75_s42.yaml	F80M	16	dual	2	75	42	9728	5888	1.784	1.001	new		
+sweep	sw_F80M_L16_dual_K3_a25_s42.yaml	F80M	16	dual	3	25	42	704	19648	1.785	1.002	new		
+sweep	sw_F80M_L16_dual_K3_a50_s42.yaml	F80M	16	dual	3	50	42	3136	12416	1.785	1.002	new		
+sweep	sw_F80M_L16_dual_K3_a75_s42.yaml	F80M	16	dual	3	75	42	5440	5504	1.785	1.002	new		
+sweep	sw_F160M_L16_dual_K2_a25_s42.yaml	F160M	16	dual	2	25	42	5440	40256	3.048	1.001	new		
+sweep	sw_F160M_L16_dual_K2_a50_s42.yaml	F160M	16	dual	2	50	42	12352	26432	3.048	1.001	new		
+sweep	sw_F160M_L16_dual_K2_a75_s42.yaml	F160M	16	dual	2	75	42	19328	12416	3.048	1.001	new		
+sweep	sw_F160M_L16_dual_K3_a25_s42.yaml	F160M	16	dual	3	25	42	2944	38720	3.050	1.001	new		
+sweep	sw_F160M_L16_dual_K3_a50_s42.yaml	F160M	16	dual	3	50	42	7360	25472	3.050	1.001	new		
+sweep	sw_F160M_L16_dual_K3_a75_s42.yaml	F160M	16	dual	3	75	42	11840	11968	3.050	1.001	new		

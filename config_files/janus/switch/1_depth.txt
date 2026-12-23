@@ -1,0 +1,11 @@
+config_files/janus/switch/sw_F80M_L32_purewide_s42.yaml
+config_files/janus/switch/sw_F80M_L32_dual_K4_a50_s43.yaml
+config_files/janus/switch/sw_F80M_L32_purewide_s43.yaml
+config_files/janus/switch/sw_F80M_L32_dual_K4_a50_s44.yaml
+config_files/janus/switch/sw_F80M_L32_purewide_s44.yaml
+config_files/janus/switch/sw_F80M_L8_dual_K4_a50_s42.yaml
+config_files/janus/switch/sw_F80M_L8_purewide_s42.yaml
+config_files/janus/switch/sw_F80M_L8_dual_K4_a50_s43.yaml
+config_files/janus/switch/sw_F80M_L8_purewide_s43.yaml
+config_files/janus/switch/sw_F80M_L8_dual_K4_a50_s44.yaml
+config_files/janus/switch/sw_F80M_L8_purewide_s44.yaml

@@ -101,15 +101,18 @@ wide path more than its deep path. Caveat: measured on models trained all-dual w
 Update-only gating, K=4, a=25-50, no cap (config knob `gate_residual: "ungated"`; examples in
 `config_files/janus/review/*gateungated*`). Everything in 3.4/3.5 that supports it is single-seed.
 
-## 5. What would need new compute (priority order)
+## 5. Full re-run with both fixes (prepared, needs compute)
 
-1. Update-only, 2 more seeds at L=32 (the depth claim) and at F160M a=50.
-2. Update-only, 3 seeds at F80M a=25.
-3. Optionally the main sweep (a x K) with update-only gating, so main table and analyses use one gate.
-4. Ideas not started: local (sliding-window) attention in loop iterations 2..K to remove most of the
-   attention-score overhead; placing dual blocks only in the layers that need them (3.8).
-Configs for 1-2 can be derived from `config_files/janus/review/*gateungated*` by changing the seed.
-New cluster: data paths, tokenizer path and launcher partitions in the configs are Leonardo-specific.
+`config_files/janus/switch/` (start with its README) holds the configs for re-running the paper's
+experiments with update-only gating AND total-FLOP matching (attention scores counted):
+- **Runs:** 66 in total. 18 are reused from the review round (identical settings); 48 are new.
+- **Cost:** about 40k A100 GPU-hours. The depth and main-table lists alone are about 31k.
+- **Inputs on S3:** training data and tokenizer under `fraunhofer:janus-dualpath/training_data/`.
+- **Generator:** `tools/make_switch_configs.py`; widths come from `tools/total_flops.py`.
+- **Tables:** `scripts/evaluation/render_switch_tables.py`.
+
+Not started: local (sliding-window) attention in loop iterations 2..K, and placing dual blocks only
+in the layers that need them (3.8).
 
 ## 6. Where things are
 
@@ -120,6 +123,7 @@ New cluster: data paths, tokenizer path and launcher partitions in the configs a
 | Table renderers (need Leonardo paths) | `scripts/evaluation/render_paper_tables.py`, `render_review_tables.py` |
 | Export script | `scripts/evaluation/export_results.py` |
 | Review-round configs and launch lists | `config_files/janus/review/` |
+| Full re-run configs (update-only, total-FLOP matched) | `config_files/janus/switch/` |
 | Which run is behind which original table | `config_files/janus/paper_checkpoints_manifest.tsv` |
 | Which run is behind which review-round arm | `scripts/backup/review_round_layout.tsv` |
 | Inference analyses (gate interventions, layer sweep) | `scripts/analysis/revision_analysis/` |
