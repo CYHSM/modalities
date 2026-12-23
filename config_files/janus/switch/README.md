@@ -70,7 +70,9 @@ python config_files/janus/tools/make_switch_configs.py \
 ```
 
 - **Data and tokenizer:** S3 `fraunhofer:janus-dualpath/training_data/`, with `tokenized/` laid out
-  under the same relative paths and the file list in `data_files.txt`.
+  under the same relative paths and the file list in `data_files.txt` (verified 2026-12-23, 0 differences).
+  The list has 436 entries but 435 files: `score3.0-3.5/part-00021.pbin` appears twice in every config
+  since the original runs. Keep it that way for comparability.
 - **Launchers:** `../run_array_16nodes.sh`, `../run_warmstart.sh` and
   `scripts/evaluation/queue_eval_after_training.sh` carry Leonardo's account, partition and paths in
   their headers; adapt them.
